@@ -212,6 +212,36 @@ export function VisitorHero({
         </p>
       </div>
 
+      {/* Promoción cruzada con TONE3000 (2026-12-02): la integración es gratis
+          para desarrolladores independientes a cambio de mostrar su logo
+          completo, explicar el beneficio y enlazar a tone3000.com. No sacar
+          sin revisar sus condiciones (tone3000.com/api#cross-promotion). */}
+      <div className="flex flex-col gap-4 border-t border-white/10 pt-8 sm:flex-row sm:items-center sm:gap-8">
+        <a
+          href="https://www.tone3000.com"
+          rel="noopener"
+          className="shrink-0 self-start rounded-xl bg-onyx-black/60 p-4"
+          aria-label="TONE3000"
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/tone3000-logo.png" alt="TONE3000" width={210} height={32} className="h-8 w-auto" />
+        </a>
+        <div className="flex flex-col gap-2">
+          <h2 className="font-display text-xl font-bold text-white sm:text-2xl">
+            Amplificadores reales, con TONE3000
+          </h2>
+          <p className="text-xs leading-relaxed text-white/55">
+            Grabá la guitarra o el bajo limpios y pasalos por la captura de un amplificador o un
+            pedal real. Desde la app buscás entre miles de capturas NAM de{" "}
+            <a href="https://www.tone3000.com" rel="noopener" className="text-neon-cyan hover:underline">
+              TONE3000
+            </a>
+            , hechas por una comunidad de todo el mundo, entrás con tu cuenta gratis y la captura baja
+            sola a tu proyecto, con su autor y su licencia a la vista.
+          </p>
+        </div>
+      </div>
+
       <div className="flex flex-col gap-4 border-t border-white/10 pt-8">
         <h2 className="font-display text-xl font-bold text-white sm:text-2xl">
           Para quién es

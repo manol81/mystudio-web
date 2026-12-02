@@ -14,7 +14,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
-const LAST_UPDATED = "20/10/2026";
+const LAST_UPDATED = "02/12/2026";
 const CONTACT_EMAIL = "manolocenter@gmail.com";
 
 export const metadata: Metadata = {
@@ -204,6 +204,27 @@ export default function PrivacyPage() {
         <p>
           Podés exportar la mezcla final o un respaldo completo del proyecto y compartirlos con el
           selector de tu sistema operativo: eso queda bajo tu control.
+        </p>
+      </Section>
+
+      <Section title="TONE3000 (capturas de amplificadores)">
+        <p>
+          Desde la app podés buscar y bajar capturas NAM de{" "}
+          <a href="https://www.tone3000.com" className="text-neon-cyan hover:underline" rel="noopener">
+            TONE3000
+          </a>
+          , un servicio de otra empresa. Para eso entrás con tu cuenta de TONE3000 en su propia
+          página (tu correo se lo das a ellos, no a {SITE_NAME}). La app guarda en el teléfono la
+          sesión que te da TONE3000 y le pide tus listas de tonos y las capturas que elegís. Esos
+          datos los trata TONE3000 según su{" "}
+          <a href="https://www.tone3000.com/privacy" className="text-neon-cyan hover:underline" rel="noopener">
+            política de privacidad
+          </a>
+          .
+        </p>
+        <p>
+          Las capturas son de sus autores: quedan en tu teléfono, no se suben a nuestra nube ni
+          viajan en las copias del proyecto. Podés salir de TONE3000 desde la app cuando quieras.
         </p>
       </Section>
 
